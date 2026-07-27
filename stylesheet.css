@@ -1,0 +1,100 @@
+.t3ti-panel {
+    min-width: 24px;
+    margin: 4px 2px;
+    padding: 0 6px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 5px;
+    background-color: rgba(15, 18, 17, 0.9);
+}
+
+.t3ti-running {
+    border-color: rgba(70, 224, 167, 0.72);
+    background-color: #12372b;
+    box-shadow: inset 0 -2px 0 #46e0a7;
+}
+
+.t3ti-finished {
+    border-color: #ffc04a;
+    background-color: #d87800;
+    box-shadow: 0 0 9px rgba(255, 166, 32, 0.48);
+}
+
+.t3ti-label,
+.t3ti-kicker,
+.t3ti-title,
+.t3ti-worker,
+.t3ti-meta,
+.t3ti-status,
+.t3ti-open {
+    font-family: monospace;
+}
+
+.t3ti-label {
+    color: #f2fff9;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-align: center;
+}
+
+.t3ti-idle .t3ti-label {
+    color: #9aa59f;
+}
+
+.t3ti-finished .t3ti-label {
+    color: #17120a;
+}
+
+.t3ti-header {
+    min-width: 340px;
+    padding: 8px 5px 5px;
+}
+
+.t3ti-kicker {
+    color: #6edcb0;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.t3ti-title {
+    padding-top: 4px;
+    color: #f3fff9;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.t3ti-row {
+    min-width: 340px;
+    padding: 6px 5px;
+}
+
+.t3ti-worker {
+    color: #e8fff4;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.t3ti-meta {
+    padding-top: 3px;
+    color: #91a199;
+    font-size: 9px;
+}
+
+.t3ti-status {
+    color: #76847e;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.t3ti-status-running {
+    color: #41e1a6;
+}
+
+.t3ti-status-finished {
+    color: #ffb224;
+}
+
+.t3ti-open {
+    color: #41e1a6;
+    font-weight: 800;
+}

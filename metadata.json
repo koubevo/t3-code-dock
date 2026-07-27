@@ -1,0 +1,7 @@
+{
+  "uuid": "t3-thread-indicator@local",
+  "name": "T3 Thread Indicator",
+  "description": "Local-only T3 Code worker telemetry",
+  "shell-version": ["46"],
+  "version": 1
+}
